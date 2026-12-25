@@ -1,0 +1,7 @@
+umar 1234 25910
+adil 1111 40
+ali 1234 2000
+fahad 7777 1000
+abbas 8899 74200
+uzair 4567 80
+mufaddal 6767 0 
